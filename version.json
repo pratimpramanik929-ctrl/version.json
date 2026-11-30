@@ -1,4 +1,5 @@
 {
-  "version": "12.3.12",
-  "apkUrl": "https://github.com/pratimpramanik929-ctrl/lockin-app/releases/latest/download/app-debug.apk"
+  "version": "12.3.13",
+  "apkUrl": "https://github.com/pratimpramanik929-ctrl/lockin-app/releases/latest/download/app-debug.apk",
+  "notes": "• Refined JEE dashboard & Regain-style polish with Dark / Light theme modes\n• Sticky notes in Widgets, upcoming exam notifications & What's New in update modal"
 }
