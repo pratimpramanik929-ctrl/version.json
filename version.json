@@ -1,6 +1,6 @@
 {
-  "version": "12.4.0",
+  "version": "12.4.1",
   "apkUrl": "https://appdropper.io/lockin",
   "backupApkUrl": "https://github.com/pratimpramanik929-ctrl/lockin-app/releases/latest/download/app-debug.apk",
-  "notes": "• Testing automated v12.4.0 build & App Dropper upload flow\n• Primary App Dropper link + backup download option in Update Available modal"
+  "notes": "• 500 MB per-account cloud PDF cap + storage bar in Settings • Automatic cloud-to-IndexedDB PDF download & 1/4/7-day backup + 5-day reminder\n• Today focused on daywise daily targets & quote + Sticky Notes moved to Widgets\n• Analytics with JEE Main countdown, top 2 closest exams & Schedule Exam tab\n• NTA 2027 syllabus, 150 default PYQs with edit mode, Class 11/12 filters & drag reorder"
 }
