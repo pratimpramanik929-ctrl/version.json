@@ -1,6 +1,6 @@
 {
-  "version": "12.5.71",
+  "version": "12.6.0",
   "apkUrl": "https://appdropper.io/lockin",
   "backupApkUrl": "https://github.com/pratimpramanik929-ctrl/lockin-app/releases/latest/download/app-debug.apk",
-  "notes": "• Dual-cloud PDF storage: existing Supabase storage preserved + 2 GB Appwrite Cloud pool added\n• Full cross-cloud backup & restore across all 4 folders (Physics, Chemistry, Maths & Exam Schedules)\n• Built-in in-app PDF compressor added to Exam Schedule PDF uploads in Analytics\n• Dedicated Resources tab in Profile with dynamic on-device JEE 2027 Syllabus PDF generator\n• Upgraded Light Mode + instant offline IndexedDB PDF caching"
+  "notes": "• New Exam Corner tab unifying Online NTA CBT Exams, Scores & Schedule, and Mistake Log\n• Full 2022–2026 JEE Main Official PYQ Shifts (Session 1 & Session 2) powered by Firestore & Appwrite Cloud\n• Authentic NTA Mobile CBT interface with Instructions gate, 5-state Question Palette, question/option shuffling & Exit warning popup\n• Direct PDF-to-CBT Mock converter & AI-powered custom/subject/chapter mock generator\n• Arsenal streamlined exclusively for Revision & Formula PDFs"
 }
