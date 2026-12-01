@@ -1,6 +1,6 @@
 {
-  "version": "12.5.1",
+  "version": "12.5.5",
   "apkUrl": "https://appdropper.io/lockin",
   "backupApkUrl": "https://github.com/pratimpramanik929-ctrl/lockin-app/releases/latest/download/app-debug.apk",
-  "notes": "• Fresh v12.5.1 build with generic student defaults • Live tier quota sync (200 MB for first 2 users, 25 MB for next 8 users) • 750 KB sharp PDF compression or original upload"
+  "notes": "• Full Firebase + Supabase 4-folder cloud restore (Physics, Chemistry, Maths & Exam Schedules)\n• Exam Schedule PDFs moved to Analytics above Mock Test Scores\n• Built-in offline JEE (Main) 2027 Official Syllabus + Free Resources (50 MB cap)\n• Interactive 7-step App Tutorial & upgraded high-contrast Light Mode"
 }
