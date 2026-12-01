@@ -1,6 +1,6 @@
 {
-  "version": "12.5.5",
+  "version": "12.5.6",
   "apkUrl": "https://appdropper.io/lockin",
   "backupApkUrl": "https://github.com/pratimpramanik929-ctrl/lockin-app/releases/latest/download/app-debug.apk",
-  "notes": "• Full Firebase + Supabase 4-folder cloud restore (Physics, Chemistry, Maths & Exam Schedules)\n• Exam Schedule PDFs moved to Analytics above Mock Test Scores\n• Built-in offline JEE (Main) 2027 Official Syllabus + Free Resources (50 MB cap)\n• Interactive 7-step App Tutorial & upgraded high-contrast Light Mode"
+  "notes": "• Fixed startup initialization bug in v12.5.5\n• Full Firebase + Supabase 4-folder cloud restore (Physics, Chemistry, Maths & Exam Schedules)\n• Exam Schedule PDFs moved to Analytics above Mock Test Scores\n• Built-in offline JEE (Main) 2027 Official Syllabus + Free Resources (50 MB cap)\n• Interactive 7-step App Tutorial & upgraded high-contrast Light Mode"
 }
