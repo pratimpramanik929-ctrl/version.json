@@ -1,6 +1,6 @@
 {
-  "version": "12.5.0",
+  "version": "12.5.1",
   "apkUrl": "https://appdropper.io/lockin",
   "backupApkUrl": "https://github.com/pratimpramanik929-ctrl/lockin-app/releases/latest/download/app-debug.apk",
-  "notes": "• New Profile Hub with photo upload, inline widgets, Settings & footer Help/Privacy links • 750 KB sharp PDF compression • Strict 200 MB (first 2 users) & 25 MB (next 8 users) cloud storage tiers • Upgrade to Pro (Coming Soon)"
+  "notes": "• Fresh v12.5.1 build with generic student defaults • Live tier quota sync (200 MB for first 2 users, 25 MB for next 8 users) • 750 KB sharp PDF compression or original upload"
 }
