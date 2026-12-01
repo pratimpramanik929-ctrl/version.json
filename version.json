@@ -1,6 +1,6 @@
 {
-  "version": "14.4.11",
+  "version": "12.5.0",
   "apkUrl": "https://appdropper.io/lockin",
   "backupApkUrl": "https://github.com/pratimpramanik929-ctrl/lockin-app/releases/latest/download/app-debug.apk",
-  "notes": "• Supabase Storage integration (lockin-pdfs) with 300 MB per-account cloud PDF cap • ~300 KB quality-safe on-upload PDF compressor • In-app Privacy Policy & interactive motion-graphics Help and Support hub"
+  "notes": "• New Profile Hub with photo upload, inline widgets, Settings & footer Help/Privacy links • 750 KB sharp PDF compression • Strict 200 MB (first 2 users) & 25 MB (next 8 users) cloud storage tiers • Upgrade to Pro (Coming Soon)"
 }
