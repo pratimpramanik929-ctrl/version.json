@@ -1,6 +1,6 @@
 {
-  "version": "12.6.0",
+  "version": "12.6.1",
   "apkUrl": "https://appdropper.io/lockin",
   "backupApkUrl": "https://github.com/pratimpramanik929-ctrl/lockin-app/releases/latest/download/app-debug.apk",
-  "notes": "• Strict 25/25/25 (75 total) & 90-question 2022–2026 JEE Main PYQ shifts with cleaned math/symbols & intact figures\n• All NTA question formats (MCQ, Numerical, Statement-Based, Match the List, Numerical MCQ) with 5–7 Matching/Statement cap in Section-I\n• Non-repeating custom exams with diagrams, hidden live-exam difficulty tags & 3-tier solutions in review\n• English / Hindi toggle, Saved Question Library, Report Questions & Delete Account with Firebase verification"
+  "notes": "• Version bump to v12.6.1 with 2022–2026 JEE Main PYQ shifts, cleaned math/symbols & intact figures\n• All NTA question formats (MCQ, Numerical, Statement-Based, Match the List, Numerical MCQ) with 5–7 Matching/Statement cap in Section-I\n• Non-repeating custom exams with diagrams, hidden live-exam difficulty tags & 3-tier solutions in review\n• English / Hindi toggle, Saved Question Library, Report Questions & Delete Account with Firebase verification"
 }
