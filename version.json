@@ -2,5 +2,5 @@
   "version": "12.6.0",
   "apkUrl": "https://appdropper.io/lockin",
   "backupApkUrl": "https://github.com/pratimpramanik929-ctrl/lockin-app/releases/latest/download/app-debug.apk",
-  "notes": "• New Exam Corner tab unifying Online NTA CBT Exams, Scores & Schedule, and Mistake Log\n• Full 2022–2026 JEE Main Official PYQ Shifts (Session 1 & Session 2) powered by Firestore & Appwrite Cloud\n• Authentic NTA Mobile CBT interface with Instructions gate, 5-state Question Palette, question/option shuffling & Exit warning popup\n• Direct PDF-to-CBT Mock converter & AI-powered custom/subject/chapter mock generator\n• Arsenal streamlined exclusively for Revision & Formula PDFs"
+  "notes": "• Strict 25/25/25 (75 total) & 90-question 2022–2026 JEE Main PYQ shifts with cleaned math/symbols & intact figures\n• All NTA question formats (MCQ, Numerical, Statement-Based, Match the List, Numerical MCQ) with 5–7 Matching/Statement cap in Section-I\n• Non-repeating custom exams with diagrams, hidden live-exam difficulty tags & 3-tier solutions in review\n• English / Hindi toggle, Saved Question Library, Report Questions & Delete Account with Firebase verification"
 }
