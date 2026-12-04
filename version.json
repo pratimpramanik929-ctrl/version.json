@@ -1,6 +1,6 @@
 {
-  "version": "12.6.1",
+  "version": "12.6.2",
   "apkUrl": "https://appdropper.io/lockin",
   "backupApkUrl": "https://github.com/pratimpramanik929-ctrl/lockin-app/releases/latest/download/app-debug.apk",
-  "notes": "• Upgraded Exam Corner CBT interface with mobile-first layout and cleaner scientific/math formatting\n• Local-first 2022–2026 PYQ archive and PDF-to-CBT visual cropping with background/watermark cleanup\n• Unified Match-the-List, Statement-Based, and Numerical Value question rendering"
+  "notes": "• Updated LockIN to v12.6.2\n• Refined PYQs and PDF-to-CBT flow while keeping custom question generation removed\n• Synced release metadata for the latest APK build"
 }
